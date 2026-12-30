@@ -1,0 +1,6 @@
+{
+  "name": "VeloSave — TikTok & Instagram All-in-One Downloader",
+  "description": "Unduh Video TikTok tanpa watermark, ekstrak audio TikTok MP3, simpan Instagram Story & Highlights anonim, serta unduh IG Reels, Foto, dan Carousel HD dalam satu tempat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
